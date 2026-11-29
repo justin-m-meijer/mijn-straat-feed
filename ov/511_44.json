@@ -1,0 +1,1 @@
+{"vak":"511_44","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Antwerpen-Berchem","lat":51.19949,"lon":4.43258,"soorten":["trein"],"lijnen":["EuroCity","S32"],"perUur":3.9,"perDag":65,"eerste":"05:43","laatste":"23:25"}]}
