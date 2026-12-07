@@ -1,1 +1,1 @@
-{"vak":"516_66","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Wesel","lat":51.65578,"lon":6.62686,"soorten":["trein"],"lijnen":["RE19"],"perUur":2.0,"perDag":36,"eerste":"06:21","laatste":"23:43"}]}
+{"vak":"516_66","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Wesel","lat":51.65578,"lon":6.62686,"soorten":["trein"],"lijnen":["RE19"],"perUur":2.0,"perDag":36,"eerste":"06:22","laatste":"23:43"}]}

@@ -1,1 +1,1 @@
-{"vak":"512_66","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Neuss Hbf","lat":51.20486,"lon":6.68463,"soorten":["trein"],"lijnen":["RE13"],"perUur":2.0,"perDag":33,"eerste":"05:01","laatste":"21:57"}]}
+{"vak":"512_66","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Neuss Hbf","lat":51.20486,"lon":6.68463,"soorten":["trein"],"lijnen":["RE13"],"perUur":2.0,"perDag":38,"eerste":"05:01","laatste":"23:57"}]}

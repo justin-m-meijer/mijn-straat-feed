@@ -1,1 +1,1 @@
-{"vak":"511_64","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Mönchengladbach Hbf","lat":51.19658,"lon":6.44604,"soorten":["trein"],"lijnen":["RE13"],"perUur":2.0,"perDag":33,"eerste":"05:25","laatste":"21:45"}]}
+{"vak":"511_64","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Mönchengladbach Hbf","lat":51.19658,"lon":6.44604,"soorten":["trein"],"lijnen":["RE13"],"perUur":2.0,"perDag":38,"eerste":"05:25","laatste":"23:45"}]}

@@ -1,1 +1,1 @@
-{"vak":"521_70","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Epe (Westf)","lat":52.18406,"lon":7.03022,"soorten":["trein"],"lijnen":["RB51"],"perUur":2.0,"perDag":33,"eerste":"06:29","laatste":"22:29"}]}
+{"vak":"521_70","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Epe (Westf)","lat":52.18406,"lon":7.03022,"soorten":["trein"],"lijnen":["RB51"],"perUur":2.0,"perDag":33,"eerste":"06:29","laatste":"22:29"}]}

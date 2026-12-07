@@ -1,1 +1,1 @@
-{"vak":"514_67","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Duisburg Hbf","lat":51.43001,"lon":6.77474,"soorten":["trein"],"lijnen":["ICE","Nightjet","RE19"],"perUur":3.0,"perDag":54,"eerste":"05:44","laatste":"31:31"}]}
+{"vak":"514_67","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Duisburg Hbf","lat":51.43001,"lon":6.77474,"soorten":["trein"],"lijnen":["ICE","Nightjet","RE19"],"perUur":3.0,"perDag":54,"eerste":"05:44","laatste":"31:31"}]}

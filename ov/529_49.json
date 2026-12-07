@@ -1,1 +1,1 @@
-{"vak":"529_49","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Hippolytushoef, N99","lat":52.90416,"lon":4.96317,"soorten":["bus"],"lijnen":["135","158"],"perUur":3.9,"perDag":62,"eerste":"05:59","laatste":"23:21"}]}
+{"vak":"529_49","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Hippolytushoef, N99","lat":52.90416,"lon":4.96317,"soorten":["bus"],"lijnen":["135","158"],"perUur":2.9,"perDag":48,"eerste":"05:59","laatste":"23:21"}]}

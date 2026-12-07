@@ -1,1 +1,1 @@
-{"vak":"518_71","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Lette (Kr Coesfeld)","lat":51.8928,"lon":7.18656,"soorten":["trein"],"lijnen":["RB51"],"perUur":2.0,"perDag":32,"eerste":"06:47","laatste":"22:08"}]}
+{"vak":"518_71","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Lette (Kr Coesfeld)","lat":51.8928,"lon":7.18656,"soorten":["trein"],"lijnen":["RB51"],"perUur":2.0,"perDag":31,"eerste":"07:08","laatste":"22:08"}]}

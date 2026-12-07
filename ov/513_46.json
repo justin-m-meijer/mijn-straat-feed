@@ -1,1 +1,1 @@
-{"vak":"513_46","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Noorderkempen","lat":51.35722,"lon":4.63292,"soorten":["trein"],"lijnen":["EuroCity"],"perUur":1.9,"perDag":32,"eerste":"07:01","laatste":"23:01"}]}
+{"vak":"513_46","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Noorderkempen","lat":51.35722,"lon":4.63292,"soorten":["trein"],"lijnen":["EuroCity"],"perUur":1.9,"perDag":32,"eerste":"07:01","laatste":"23:01"}]}

@@ -1,1 +1,1 @@
-{"vak":"532_49","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Vlieland, Posthuys","lat":53.26829,"lon":4.97011,"soorten":["bus"],"lijnen":["1"],"perUur":0.3,"perDag":5,"eerste":"06:05","laatste":"16:45"}]}
+{"vak":"532_49","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Vlieland, Posthuys","lat":53.26829,"lon":4.97011,"soorten":["bus"],"lijnen":["1"],"perUur":0.3,"perDag":5,"eerste":"06:05","laatste":"16:45"}]}

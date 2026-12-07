@@ -1,1 +1,1 @@
-{"vak":"508_44","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Brussels Airport-Zaventem","lat":50.89697,"lon":4.48417,"soorten":["trein"],"lijnen":["EuroCity"],"perUur":1.9,"perDag":32,"eerste":"06:11","laatste":"23:54"}]}
+{"vak":"508_44","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Brussels Airport-Zaventem","lat":50.89697,"lon":4.48417,"soorten":["trein"],"lijnen":["EuroCity"],"perUur":1.9,"perDag":32,"eerste":"06:11","laatste":"23:54"}]}

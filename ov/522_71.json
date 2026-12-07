@@ -1,1 +1,1 @@
-{"vak":"522_71","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Ochtrup","lat":52.20163,"lon":7.18458,"soorten":["trein"],"lijnen":["RB64"],"perUur":2.0,"perDag":36,"eerste":"05:55","laatste":"23:55"}]}
+{"vak":"522_71","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Ochtrup","lat":52.20163,"lon":7.18458,"soorten":["trein"],"lijnen":["RB64"],"perUur":2.0,"perDag":36,"eerste":"06:55","laatste":"24:55"}]}

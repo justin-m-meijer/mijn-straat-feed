@@ -1,1 +1,1 @@
-{"vak":"514_68","peildag":"2026-12-17","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Oberhausen Hbf","lat":51.47496,"lon":6.85186,"soorten":["trein"],"lijnen":["Nightjet","RE19"],"perUur":2.0,"perDag":41,"eerste":"05:51","laatste":"31:41"}]}
+{"vak":"514_68","peildag":"2026-12-24","venster":[7,19],"bron":"OVapi, GTFS-dienstregeling Nederland (CC0)","haltes":[{"naam":"Oberhausen Hbf","lat":51.47496,"lon":6.85186,"soorten":["trein"],"lijnen":["Nightjet","RE19"],"perUur":2.0,"perDag":41,"eerste":"05:51","laatste":"31:41"}]}
